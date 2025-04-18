@@ -1,0 +1,281 @@
+id_tendance,id_produit,id_temps,indice_popularite
+0,Black friday,7,499
+1,Nouveautés,16,181
+2,Rentrée scolaire,21,302
+3,Fêtes de fin d'année,31,408
+4,Soldes,34,125
+5,Soldes,34,331
+6,Vacances d'été,34,488
+7,Fêtes de fin d'année,45,133
+8,Rentrée scolaire,46,343
+9,Black friday,62,232
+10,Black friday,67,206
+11,Nouveautés,77,373
+12,Nouveautés,79,452
+13,Soldes,79,394
+14,Nouveautés,88,455
+15,Rentrée scolaire,96,251
+16,Nouveautés,102,129
+17,Vacances d'été,110,65
+18,Fêtes de fin d'année,111,442
+19,Fêtes de fin d'année,112,463
+20,Fêtes de fin d'année,112,369
+21,Nouveautés,114,89
+22,Vacances d'été,118,198
+23,Vacances d'été,118,305
+24,Nouveautés,120,496
+25,Soldes,120,410
+26,Soldes,120,101
+27,Nouveautés,126,58
+28,Nouveautés,135,66
+29,Nouveautés,135,185
+30,Rentrée scolaire,137,308
+31,Fêtes de fin d'année,138,300
+32,Nouveautés,141,100
+33,Black friday,144,216
+34,Nouveautés,144,129
+35,Nouveautés,148,468
+36,Vacances d'été,151,312
+37,Soldes,154,61
+38,Fêtes de fin d'année,156,69
+39,Nouveautés,160,56
+40,Soldes,164,331
+41,Nouveautés,166,320
+42,Rentrée scolaire,167,71
+43,Nouveautés,168,443
+44,Nouveautés,172,487
+45,Black friday,182,60
+46,Rentrée scolaire,188,492
+47,Rentrée scolaire,193,195
+48,Nouveautés,207,377
+49,Nouveautés,218,225
+50,Fêtes de fin d'année,220,485
+51,Nouveautés,223,388
+52,Black friday,226,327
+53,Nouveautés,227,310
+54,Black friday,229,358
+55,Soldes,232,114
+56,Nouveautés,238,152
+57,Soldes,247,245
+58,Fêtes de fin d'année,251,295
+59,Nouveautés,258,410
+60,Soldes,258,412
+61,Fêtes de fin d'année,262,372
+62,Black friday,267,256
+63,Nouveautés,297,317
+64,Vacances d'été,304,283
+65,Soldes,309,69
+66,Nouveautés,313,122
+67,Fêtes de fin d'année,314,240
+68,Black friday,317,331
+69,Nouveautés,329,412
+70,Rentrée scolaire,339,274
+71,Rentrée scolaire,339,205
+72,Vacances d'été,340,180
+73,Rentrée scolaire,341,73
+74,Nouveautés,341,190
+75,Nouveautés,353,286
+76,Rentrée scolaire,354,301
+77,Rentrée scolaire,354,304
+78,Nouveautés,361,92
+79,Soldes,361,289
+80,Black friday,363,287
+81,Black friday,364,361
+82,Black friday,368,418
+83,Nouveautés,370,388
+84,Rentrée scolaire,373,59
+85,Rentrée scolaire,379,70
+86,Rentrée scolaire,379,318
+87,Rentrée scolaire,381,264
+88,Fêtes de fin d'année,383,261
+89,Vacances d'été,388,287
+90,Fêtes de fin d'année,401,203
+91,Nouveautés,404,378
+92,Vacances d'été,406,331
+93,Black friday,408,144
+94,Nouveautés,414,454
+95,Nouveautés,425,313
+96,Nouveautés,428,401
+97,Soldes,442,207
+98,Nouveautés,452,73
+99,Fêtes de fin d'année,461,412
+100,Fêtes de fin d'année,461,168
+101,Nouveautés,468,205
+102,Fêtes de fin d'année,481,144
+103,Nouveautés,481,365
+104,Nouveautés,506,348
+105,Vacances d'été,507,85
+106,Vacances d'été,507,104
+107,Vacances d'été,508,491
+108,Rentrée scolaire,517,223
+109,Vacances d'été,519,179
+110,Black friday,520,460
+111,Nouveautés,522,477
+112,Nouveautés,526,194
+113,Rentrée scolaire,530,120
+114,Rentrée scolaire,530,191
+115,Black friday,535,243
+116,Vacances d'été,551,228
+117,Fêtes de fin d'année,563,199
+118,Soldes,563,123
+119,Fêtes de fin d'année,569,433
+120,Black friday,571,390
+121,Fêtes de fin d'année,573,401
+122,Nouveautés,578,120
+123,Soldes,583,71
+124,Nouveautés,588,343
+125,Black friday,589,235
+126,Soldes,596,231
+127,Vacances d'été,596,183
+128,Vacances d'été,597,386
+129,Vacances d'été,603,121
+130,Nouveautés,607,475
+131,Rentrée scolaire,611,130
+132,Rentrée scolaire,624,232
+133,Black friday,627,135
+134,Nouveautés,634,115
+135,Fêtes de fin d'année,635,431
+136,Vacances d'été,642,457
+137,Vacances d'été,642,488
+138,Vacances d'été,644,338
+139,Vacances d'été,647,300
+140,Nouveautés,649,289
+141,Black friday,669,64
+142,Vacances d'été,679,436
+143,Nouveautés,680,166
+144,Nouveautés,689,442
+145,Fêtes de fin d'année,697,182
+146,Vacances d'été,699,434
+147,Fêtes de fin d'année,700,135
+148,Fêtes de fin d'année,702,444
+149,Rentrée scolaire,703,478
+150,Black friday,711,269
+151,Fêtes de fin d'année,718,183
+152,Rentrée scolaire,720,120
+153,Rentrée scolaire,720,172
+154,Soldes,721,121
+155,Vacances d'été,721,468
+156,Black friday,725,112
+157,Black friday,727,179
+158,Nouveautés,727,471
+159,Soldes,727,330
+160,Nouveautés,739,269
+161,Soldes,752,271
+162,Nouveautés,764,90
+163,Fêtes de fin d'année,769,263
+164,Rentrée scolaire,781,419
+165,Nouveautés,785,292
+166,Vacances d'été,793,443
+167,Nouveautés,795,468
+168,Fêtes de fin d'année,805,312
+169,Black friday,805,455
+170,Black friday,816,354
+171,Nouveautés,816,423
+172,Nouveautés,817,424
+173,Black friday,821,368
+174,Rentrée scolaire,840,192
+175,Vacances d'été,843,334
+176,Rentrée scolaire,848,79
+177,Rentrée scolaire,848,240
+178,Nouveautés,860,180
+179,Black friday,864,346
+180,Nouveautés,864,61
+181,Nouveautés,867,278
+182,Soldes,881,410
+183,Vacances d'été,881,466
+184,Black friday,886,250
+185,Soldes,892,273
+186,Fêtes de fin d'année,909,178
+187,Rentrée scolaire,919,351
+188,Rentrée scolaire,920,458
+189,Vacances d'été,923,393
+190,Black friday,936,168
+191,Soldes,946,205
+192,Soldes,946,382
+193,Nouveautés,948,488
+194,Soldes,948,109
+195,Black friday,958,78
+196,Black friday,970,202
+197,Soldes,982,153
+198,Nouveautés,984,299
+199,Nouveautés,984,100
+200,Fêtes de fin d'année,986,96
+201,Fêtes de fin d'année,986,131
+202,Nouveautés,986,447
+203,Nouveautés,997,282
+204,Black friday,1005,279
+205,Nouveautés,1008,352
+206,Black friday,1012,172
+207,Soldes,1012,481
+208,Vacances d'été,1028,383
+209,Fêtes de fin d'année,1033,479
+210,Vacances d'été,1037,266
+211,Nouveautés,1053,334
+212,Nouveautés,1056,52
+213,Vacances d'été,1067,297
+214,Rentrée scolaire,1070,87
+215,Vacances d'été,1080,202
+216,Fêtes de fin d'année,1087,114
+217,Black friday,1087,467
+218,Fêtes de fin d'année,1095,313
+219,Fêtes de fin d'année,1095,495
+220,Nouveautés,1097,439
+221,Black friday,1098,329
+222,Vacances d'été,1099,75
+223,Rentrée scolaire,1106,136
+224,Soldes,1109,311
+225,Soldes,1112,86
+226,Soldes,1112,392
+227,Vacances d'été,1112,257
+228,Vacances d'été,1112,412
+229,Vacances d'été,1120,391
+230,Soldes,1128,96
+231,Nouveautés,1137,184
+232,Rentrée scolaire,1151,436
+233,Nouveautés,1157,455
+234,Nouveautés,1158,472
+235,Nouveautés,1159,487
+236,Black friday,1172,476
+237,Black friday,1177,463
+238,Soldes,1184,358
+239,Soldes,1185,464
+240,Nouveautés,1189,120
+241,Black friday,1190,491
+242,Soldes,1190,293
+243,Soldes,1192,124
+244,Vacances d'été,1192,381
+245,Soldes,1194,499
+246,Nouveautés,1203,360
+247,Rentrée scolaire,1221,496
+248,Nouveautés,1227,194
+249,Rentrée scolaire,1232,459
+250,Vacances d'été,1235,397
+251,Nouveautés,1246,245
+252,Fêtes de fin d'année,1249,322
+253,Soldes,1256,70
+254,Nouveautés,1259,466
+255,Rentrée scolaire,1264,332
+256,Black friday,1268,224
+257,Nouveautés,1268,74
+258,Vacances d'été,1269,358
+259,Fêtes de fin d'année,1270,488
+260,Nouveautés,1270,347
+261,Fêtes de fin d'année,1272,77
+262,Fêtes de fin d'année,1272,241
+263,Soldes,1277,441
+264,Soldes,1281,339
+265,Vacances d'été,1297,76
+266,Rentrée scolaire,1299,54
+267,Nouveautés,1303,500
+268,Soldes,1309,107
+269,Fêtes de fin d'année,1311,480
+270,Black friday,1315,374
+271,Nouveautés,1315,230
+272,Rentrée scolaire,1317,358
+273,Black friday,1320,181
+274,Fêtes de fin d'année,1324,352
+275,Nouveautés,1326,177
+276,Rentrée scolaire,1331,358
+277,Rentrée scolaire,1333,134
+278,Fêtes de fin d'année,1337,380
+279,Soldes,1337,335
