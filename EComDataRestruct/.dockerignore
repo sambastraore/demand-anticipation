@@ -1,0 +1,11 @@
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.DS_Store
+app/
+test.ipynb
+.env
+.gitignore
