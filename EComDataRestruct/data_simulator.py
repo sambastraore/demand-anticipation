@@ -5,7 +5,7 @@ from random import randint, choice
 def simulate_data():
     today = date.today()
     start_date = today - timedelta(days=30)
-    products = ["Produit A", "Produit B", "Produit C", "Produit D"]
+    products = ["Produit A", "Produit B", "Produit C", "Produit D", "Produit E", "Produit F", "Produit G", "Produit H", "Produit I", "Produit J", "Produit K", "Produit L", "Produit M", "Produit N", "Produit O", "Produit P", "Produit Q", "Produit R", "Produit S", "Produit T"]
     data = []
 
     for product in products:

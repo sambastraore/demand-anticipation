@@ -50,21 +50,27 @@ const applySort = () => {
 
   const sorted = entries.sort(([, a], [, b]) => {
     switch (sortOption.value) {
-      case 'real_desc':
+      case 'real_desc':        // ↓ baisse réelle = tendance négative = plus petit en haut
         return a.real_trend - b.real_trend
-      case 'real_asc':
+      case 'real_asc':         // ↑ hausse réelle = tendance positive = plus grand en haut
         return b.real_trend - a.real_trend
-      case 'predicted_desc':
+      case 'predicted_desc':   // ↓ baisse prédite = tendance négative
         return a.predicted_trend - b.predicted_trend
-      case 'predicted_asc':
+      case 'predicted_asc':    // ↑ hausse prédite = tendance positive
         return b.predicted_trend - a.predicted_trend
       default:
         return 0
     }
   })
-  products.value = Object.fromEntries(sorted)
-}
 
+  // ⚠️ Important : recrée un objet simple sans transformer les types
+  const sortedObject = {}
+  for (const [key, value] of sorted) {
+    sortedObject[key] = value
+  }
+
+  products.value = sortedObject
+}
 const intervals = {
   '5s': 5000,
   '1min': 60 * 1000,
@@ -78,7 +84,7 @@ const intervals = {
 // Get data from the API
 const fetchData = async () => {
   try {
-    const res = await axios.get("http://middleapp:5000/api/metrics")
+    const res = await axios.get("http://localhost:5000/api/metrics")
     products.value = res.data
     applySort()
   } catch (error) {
